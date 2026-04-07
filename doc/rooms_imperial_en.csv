@@ -1,0 +1,24 @@
+Building,Floor,Room,X[ft],Y[ft],Area[sqft],Perimeter[ft],Perimeter Without Openings[ft],Wall Area[sqft],Wall Area Without Openings[sqft],Volume[cu ft]
+Main Building,1ST FLOOR,Bath,5,7,,25,23,185,172,274.6
+Main Building,1ST FLOOR,Bedroom,8,11,,40,35,351,302,727.9
+Main Building,1ST FLOOR,Entry,7,12,,34,26,257,222,632.2
+Main Building,1ST FLOOR,Kitchen,5,8,,23,23,196,196,345.6
+Main Building,1ST FLOOR,Living,14,13,,50,47,417,365,1456.3
+Main Building,1ST FLOOR,Primary,8,11,,38,36,324,290,746.1
+Main Building,2ND FLOOR,Bath,5,8,,25,23,215,202,322.3
+Main Building,2ND FLOOR,Bedroom,8,11,,39,34,362,311,855.6
+Main Building,2ND FLOOR,Kitchen,5,8,,23,23,212,212,375.9
+Main Building,2ND FLOOR,Living,14,12,,52,46,493,435,1584.7
+Main Building,2ND FLOOR,Primary,12,11,,47,41,449,365,1151.3
+Main Building,3RD FLOOR,Bath,5,8,,25,23,191,178,289.2
+Main Building,3RD FLOOR,Bedroom,8,11,,38,31,351,287,821.2
+Main Building,3RD FLOOR,Den,7,9,,32,25,255,187,496.0
+Main Building,3RD FLOOR,Kitchen,5,8,,23,23,204,204,358.5
+Main Building,3RD FLOOR,Living,14,14,,54,43,480,372,1563.4
+Main Building,3RD FLOOR,Primary,12,11,,45,39,423,352,1188.1
+Main Building,4TH FLOOR,Bath,5,7,,25,23,193,180,284.9
+Main Building,4TH FLOOR,Bedroom,9,10,,38,32,322,264,759.2
+Main Building,4TH FLOOR,Dining,9,15,,49,31,309,290,778.7
+Main Building,4TH FLOOR,Kitchen,5,8,,23,23,176,176,310.5
+Main Building,4TH FLOOR,Living,13,15,,40,37,362,323,1591.8
+Main Building,4TH FLOOR,Primary,12,10,,45,39,356,286,1003.4
